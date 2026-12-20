@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.FitTrack" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary_teal</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/surface_white</item>
+        <item name="colorSecondary">@color/accent_blue</item>
+        <item name="colorOnSecondary">@color/surface_white</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+    </style>
+</resources>

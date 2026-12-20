@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">FitTrack</string>
+
+    <string name="tab_calculator">Calculator</string>
+    <string name="tab_tips">Tips</string>
+    <string name="tab_about">About</string>
+
+    <string name="hint_name">Full Name</string>
+    <string name="hint_age">Age (years)</string>
+    <string name="hint_height">Height (cm)</string>
+    <string name="hint_weight">Weight (kg)</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="label_activity">Activity Level</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_reset">Reset</string>
+
+    <string-array name="activity_levels">
+        <item>Low</item>
+        <item>Moderate</item>
+        <item>High</item>
+    </string-array>
+
+    <string name="err_name_required">Please enter your name</string>
+    <string name="err_age_range">Enter valid age (5 - 100)</string>
+    <string name="err_height_range">Enter valid height (50 - 250 cm)</string>
+    <string name="err_weight_range">Enter valid weight (10 - 300 kg)</string>
+    <string name="err_gender_required">Please select gender</string>
+
+    <string name="label_bmi_format">BMI: %1$s</string>
+    <string name="label_category_format">Category: %1$s</string>
+    <string name="label_healthy_range">Healthy Weight Range: %1$s - %2$s kg</string>
+    <string name="label_water_intake">Daily Water Intake: %1$s L</string>
+    <string name="btn_health_tips">Health Tips</string>
+    <string name="btn_share_result">Share Result</string>
+    <string name="btn_recalculate">Recalculate</string>
+    <string name="share_bmi_format">My BMI is %1$s (%2$s) - via FitTrack</string>
+
+    <string name="cat_underweight">Underweight</string>
+    <string name="cat_normal">Normal</string>
+    <string name="cat_overweight">Overweight</string>
+    <string name="cat_obese">Obese</string>
+
+    <string-array name="tips_underweight">
+        <item>• Eat nutrient-dense meals with healthy fats like nuts, yogurt, and eggs.</item>
+        <item>• Add protein-rich snacks between main meals.</item>
+        <item>• Pair strength exercises with balanced calorie intake.</item>
+        <item>• Consult a nutritionist for a steady weight-gain plan.</item>
+    </string-array>
+
+    <string-array name="tips_normal">
+        <item>• Maintain your balanced diet with vegetables, fruits, and lean protein.</item>
+        <item>• Aim for at least 150 minutes of moderate activity weekly.</item>
+        <item>• Stay consistent with hydration and 7-8 hours of sleep.</item>
+        <item>• Do periodic health checkups to keep habits on track.</item>
+    </string-array>
+
+    <string-array name="tips_overweight">
+        <item>• Reduce sugary drinks, refined snacks, and late-night portion sizes.</item>
+        <item>• Start with brisk walking for 30-45 minutes most days.</item>
+        <item>• Fill half your plate with high-fiber salads and vegetables.</item>
+        <item>• Track weekly progress rather than expecting overnight changes.</item>
+    </string-array>
+
+    <string-array name="tips_obese">
+        <item>• Seek guidance from a doctor or certified dietitian before strict plans.</item>
+        <item>• Begin with low-impact exercises like walking or swimming.</item>
+        <item>• Replace fried foods with grilled, steamed, or baked options.</item>
+        <item>• Set small, realistic monthly milestones for sustainable health.</item>
+    </string-array>
+
+    <string name="tips_empty_notice">Calculate your BMI first to view tailored tips. Showing Normal tips by default:</string>
+
+    <string name="about_purpose">FitTrack calculates your Body Mass Index (BMI), healthy weight range, daily hydration target, and category-based tips.</string>
+    <string name="about_disclaimer">Disclaimer: This app is for educational use only and is not a medical diagnosis.</string>
+    <string name="btn_who_bmi">WHO BMI Guide</string>
+    <string name="btn_call_1122">Call 1122</string>
+    <string name="who_bmi_url">https://www.who.int/europe/news-room/fact-sheets/item/a-healthy-lifestyle---who-recommendations</string>
+    <string name="emergency_number">1122</string>
+
+    <string name="menu_reset">Reset</string>
+    <string name="menu_water_reminder">Water Reminder</string>
+    <string name="menu_about">About</string>
+    <string name="reset_dialog_title">Reset Form</string>
+    <string name="reset_dialog_msg">Clear all entered values?</string>
+    <string name="about_dialog_title">About FitTrack</string>
+    <string name="about_dialog_msg">Version 1.0\nDeveloper: Sara Kalsoom\nCDE-315 Mid-Term Lab Project</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+    <string name="dialog_ok">OK</string>
+
+    <string name="water_channel_name">Water Reminders</string>
+    <string name="water_channel_desc">Reminders to drink water during the day</string>
+    <string name="water_notif_title">Hydration Reminder</string>
+    <string name="water_notif_msg">Time to drink a glass of water, %1$s!</string>
+    <string name="default_user_name">Friend</string>
+    <string name="permission_notif_denied">Notification permission denied.</string>
+    <string name="err_intent_failed">Unable to open external app.</string>
+</resources>
